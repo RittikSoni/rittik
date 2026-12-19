@@ -1,28 +1,60 @@
 import rsCustomVideo from "../../public/assets/projects/rs_custom_video.jpg";
-import rsPredictionOfDementia from "../../public/assets/projects/rs_prediction_of_dementia.png";
-import rsPredictionOfDiseases from "../../public/assets/projects/rs_prediction_of_diseases.png";
+import rsPredictionOfDementia from "../../public/assets/projects/rs_prediction_of_dementia.webp";
+import rsPredictionOfDiseases from "../../public/assets/projects/rs_prediction_of_diseases.webp";
 import rsAahc from "../../public/assets/projects/rs_aahc.jpg";
 import rsMessengerPegasus from "../../public/assets/projects/rs_pegasus_messenger.jpg";
 import rsNetflix from "../../public/assets/projects/rs_netflix_clone.jpg";
-import rsTinder from "../../public/assets/projects/rs_tinder_clone.png";
-import rsMotherEarthGame from "../../public/assets/projects/rs_mother_earth_game.png";
-import rsAiEjustice from "../../public/assets/projects/ai_ejustice.png";
+import rsTinder from "../../public/assets/projects/rs_tinder_clone.webp";
+import rsMotherEarthGame from "../../public/assets/projects/rs_mother_earth_game.webp";
+import rsAiEjustice from "../../public/assets/projects/ai_ejustice.webp";
 import rsEcommerceApp from "../../public/assets/projects/rs_elpisverse_ecommerce_app.jpg";
 import rsWeatherForecast from "../../public/assets/projects/rs_weather_forecast.jpg";
 import rsAdgl from "../../public/assets/projects/rittik_adgl.jpg";
 import rsDoctorsAI from "../../public/assets/projects/doctors_ai_king_rittik.jpg";
 import rsBloom from "../../public/assets/projects/bloom_kingrittik.jpg";
-import rsPatientAI from "../../public/assets/projects/patient_ai.png";
+import rsPatientAI from "../../public/assets/projects/patient_ai.webp";
+import rsTheAI from "../../public/assets/projects/the_ai_king_rittik.webp";
+import rsMultiplayerGames from "../../public/assets/projects/multiplayer_games_king_rittik.webp";
 
 export const projectData = [
+  {
+    id: 16,
+    title: "The AI",
+    description:
+      "An all-in-one AI workspace unifying leading frontier models (GPT, Claude, Gemini, DeepSeek & more) into a single app. Chat, compare answers side-by-side, research deeply, write, code, and generate images, videos, and presentations across mobile and web.",
+    image: rsTheAI,
+    projectLink:
+      "https://play.google.com/store/apps/details?id=com.kingrittik.the_ai&pcampaignid=web_share",
+    appStoreLink:
+      "https://apps.apple.com/us/app/the-ai-all-in-one-ai/id6840994528",
+    sourceCode: null,
+    author: "Rittik Soni",
+    tags: ["iOS", "Android", "Multi-AI"],
+    category: ["AI", "Mobile App", "Productivity"],
+    featured: true,
+  },
+  {
+    id: 17,
+    title: "1 2 3 4 Player Games",
+    description:
+      "An offline local multiplayer game collection for 1 to 4 players on a single device. Includes tabletop and arcade favorites like Ludo Royale, Snakes & Ladders, Yanzy, and F1 Reaction Duel.",
+    image: rsMultiplayerGames,
+    projectLink:
+      "https://play.google.com/store/apps/details?id=com.kingrittik.multiplayer_games&pcampaignid=web_share",
+    sourceCode: null,
+    author: "Rittik Soni",
+    tags: ["Android", "Offline", "Multiplayer"],
+    category: ["Game", "Mobile App"],
+    featured: true,
+  },
   {
     id: 1,
     title: "USG&J: E-Commerce App",
     description:
       "A cross-platform e-commerce app for Android, iOS, web, and soon Windows. Elevate user experience with seamless order tracking, lightning-fast real-time search, and an extensive product catalog. Ensuring secure transactions on every device.",
     image: rsEcommerceApp,
-    projectLink:
-      "https://play.google.com/store/apps/details?id=com.kingrittik.elpis",
+    // projectLink:
+    //   "https://play.google.com/store/apps/details?id=com.kingrittik.elpis",
     sourceCode: null,
     author: "Rittik Soni",
     tags: ["iOS", "Android", "Web"],
@@ -134,7 +166,7 @@ export const projectData = [
     projectLink: null,
     sourceCode: "https://github.com/RittikSoni/AI-ML",
     author: "Rittik Soni",
-    tags: ["AI","Machine Learning", "Healthcare"],
+    tags: ["AI", "Machine Learning", "Healthcare"],
     category: "AI",
     featured: false,
   },

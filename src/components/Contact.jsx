@@ -8,9 +8,10 @@ import {
 import { BsDiscord } from "react-icons/bs";
 import { SiMedium } from "react-icons/si";
 import {
-  discord, github, googlePlay, linkedIn, mail, medium, youtube, instagram,
+  discord, github, googlePlay, appStore, linkedIn, mail, medium, youtube, instagram,
 } from "@/data/socialLinks";
 import { useTheme } from "@/context/ThemeContext";
+import AskAiAboutMe from "./askAi/AskAiAboutMe";
 
 const SOCIALS = [
   { icon: FaGithub,     href: github,       label: "GitHub",     size: 20 },
@@ -20,7 +21,7 @@ const SOCIALS = [
   { icon: BsDiscord,    href: discord,       label: "Discord",    size: 20 },
   { icon: SiMedium,     href: medium,        label: "Medium",     size: 19 },
   { icon: FaGooglePlay, href: googlePlay,    label: "Play Store", size: 17 },
-  { icon: FaApple,      href: "https://apps.apple.com/in/app/doctors-ai/id6758019612", label: "App Store", size: 21 },
+  { icon: FaApple,      href: appStore,      label: "App Store",  size: 21 },
 ];
 
 const Contact = () => {
@@ -181,6 +182,22 @@ const Contact = () => {
               </Link>
             </div>
           ))}
+        </div>
+
+        {/* Secondary: Ask AI — visually separated from primary contact icons */}
+        <div
+          style={{
+            maxWidth: "360px",
+            margin: "40px auto 0",
+            paddingTop: "20px",
+            borderTop: "1px solid var(--border-subtle)",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            opacity: 0.78,
+          }}
+        >
+          <AskAiAboutMe title="Ask AI about Rittik" align="center" compact />
         </div>
       </div>
 

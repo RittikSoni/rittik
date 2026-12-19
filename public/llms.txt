@@ -51,6 +51,7 @@ Large Language Models (LLMs), Machine Learning, Mobile App Development,
 Web Development, Software Architecture, Firebase, Google Cloud, AWS
 
 # Key Projects
+- The AI: All-in-one multi-model AI workspace (Android, iOS)
 - Doctors AI: AI-powered medical assistant (Android, iOS)
 - Patients AI: AI-powered health companion for everyone (Android, iOS)
 - Hospitals AI: AI-powered hospital management system (Web)

@@ -8,4 +8,6 @@ export const instagram = "https://www.instagram.com/kingrittikofficial";
 export const discord = "https://discord.gg/Tmn6BKwSnr";
 export const googlePlay =
   "https://play.google.com/store/apps/dev?id=4707482099887111290";
+export const appStore =
+  "https://apps.apple.com/in/developer/rittik-soni/id1870330408";
 

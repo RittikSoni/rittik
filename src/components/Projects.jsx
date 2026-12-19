@@ -1,5 +1,6 @@
 "use client";
 import { projectData } from "@/data/projectData";
+import { appStore, github, googlePlay } from "@/data/socialLinks";
 import React, { useState, useEffect, useRef } from "react";
 import ProjectItem from "./ProjectItem";
 
@@ -205,7 +206,7 @@ const Projects = () => {
         >
           More on{" "}
           <a
-            href="https://github.com/RittikSoni"
+            href={github}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -219,7 +220,7 @@ const Projects = () => {
           </a>
           ,{" "}
           <a
-            href="https://play.google.com/store/apps/dev?id=4707482099887111290"
+            href={googlePlay}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -233,7 +234,7 @@ const Projects = () => {
           </a>
           ,{" "}
           <a
-            href="https://apps.apple.com/in/app/doctors-ai/id6758019612"
+            href={appStore}
             target="_blank"
             rel="noopener noreferrer"
             style={{

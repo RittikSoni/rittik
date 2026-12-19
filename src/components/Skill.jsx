@@ -1,9 +1,12 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
+import { useTheme } from "@/context/ThemeContext";
 
 const Skill = ({ skillName, imgSrc, imgAlt }) => {
   const [hovered, setHovered] = useState(false);
+  const { theme } = useTheme();
+  const isDark = theme === "dark";
 
   return (
     <div
@@ -52,27 +55,43 @@ const Skill = ({ skillName, imgSrc, imgAlt }) => {
         }}
       />
 
-      {/* Icon */}
+      {/* Icon badge — keeps dark & multicolor brand marks crisp in both themes */}
       <div
         style={{
           position: "relative",
-          width: "48px",
-          height: "48px",
+          width: "52px",
+          height: "52px",
+          padding: "8px",
+          borderRadius: "14px",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          filter: hovered
-            ? "drop-shadow(0 0 10px rgba(6,182,212,0.7)) brightness(1.15)"
-            : "brightness(0.9)",
-          transition: "filter 0.3s ease",
+          background: isDark
+            ? hovered
+              ? "#ffffff"
+              : "rgba(255,255,255,0.92)"
+            : hovered
+              ? "rgba(6,182,212,0.08)"
+              : "rgba(15,23,42,0.035)",
+          border: isDark
+            ? "1px solid rgba(255,255,255,0.22)"
+            : "1px solid var(--border-subtle)",
+          boxShadow: hovered
+            ? isDark
+              ? "0 6px 20px rgba(6,182,212,0.3)"
+              : "0 4px 14px rgba(6,182,212,0.16)"
+            : isDark
+              ? "0 2px 10px rgba(0,0,0,0.25)"
+              : "none",
+          transition: "all 0.28s ease",
         }}
       >
         <Image
           src={imgSrc}
-          height={46}
-          width={46}
+          height={36}
+          width={36}
           alt={imgAlt}
-          style={{ objectFit: "contain" }}
+          style={{ objectFit: "contain", width: "100%", height: "100%" }}
         />
       </div>
 

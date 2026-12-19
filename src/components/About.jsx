@@ -13,8 +13,9 @@ import {
 } from "react-icons/fi";
 import { MdOutlineVideoLibrary } from "react-icons/md";
 import {
-  github, linkedIn, youtube, instagram, medium, discord, googlePlay,
+  github, linkedIn, youtube, instagram, medium, discord, googlePlay, appStore,
 } from "@/data/socialLinks";
+import AskAiAboutMe from "./askAi/AskAiAboutMe";
 
 const SOCIALS = [
   {
@@ -82,9 +83,9 @@ const SOCIALS = [
   },
   {
     Icon: FaApple,
-    href: "https://apps.apple.com/in/app/doctors-ai/id6758019612",
+    href: appStore,
     label: "App Store",
-    handle: "Doctors AI",
+    handle: "Rittik Soni",
     color: "var(--text-primary)",
     bg: "rgba(255,255,255,0.06)",
     border: "rgba(255,255,255,0.12)",
@@ -212,6 +213,10 @@ const About = () => {
                 Off screen, you&apos;ll find me on a football pitch, planning the next trip, or deep-diving into
                 a new technology rabbit hole.
               </p>
+            </div>
+
+            <div style={{ marginTop: "32px" }}>
+              <AskAiAboutMe title="Ask AI about Rittik" align="left" />
             </div>
           </div>
 
