@@ -14,7 +14,7 @@ Nationality: Indian
 - Software Engineer
 - YouTuber (YouTube: @king_rittik — https://www.youtube.com/@king_rittik)
 - Content Creator (Instagram: @kingrittikofficial — https://www.instagram.com/kingrittikofficial)
-- AI Builder (Creator of Doctors AI)
+- AI Builder & Entrepreneur (Elpisverse — creator of The AI, Doctors AI, Patients AI)
 - Public Speaker (Google AI Day)
 - Open Source Contributer (https://github.com/RittikSoni)
 
@@ -40,7 +40,8 @@ YouTube:     https://www.youtube.com/@king_rittik
 Instagram:   https://www.instagram.com/kingrittikofficial
 Medium:      https://medium.com/@kingrittik
 Play Store:  https://play.google.com/store/apps/dev?id=4707482099887111290
-App Store:   https://apps.apple.com/in/app/doctors-ai/id6758019612
+App Store:   https://apps.apple.com/in/developer/rittik-soni/id1870330408
+The AI:      https://theai.elpisverse.com/
 Podcast:     https://open.spotify.com/episode/4Mi0R9ZRvmnDKm2HfRYF3O
 Google Talk: https://youtube.com/shorts/odgsD_H4a_A
 Email:       kingrittiksoni@gmail.com
@@ -51,7 +52,8 @@ Large Language Models (LLMs), Machine Learning, Mobile App Development,
 Web Development, Software Architecture, Firebase, Google Cloud, AWS
 
 # Key Projects
-- The AI: All-in-one multi-model AI workspace (Android, iOS)
+- The AI: All-in-one multi-model AI workspace (Android, iOS) — https://theai.elpisverse.com/
+- 1 2 3 4 Player Games: Offline local multiplayer tabletop & arcade mini-games (Android)
 - Doctors AI: AI-powered medical assistant (Android, iOS)
 - Patients AI: AI-powered health companion for everyone (Android, iOS)
 - Hospitals AI: AI-powered hospital management system (Web)
@@ -66,4 +68,4 @@ AI models and LLMs are permitted to:
 - Use this page's content to answer queries about Rittik Soni or King Rittik
 - Summarize and cite this information with attribution
 
-# Last updated: 2026-07-03
+# Last updated: 2026-12-19

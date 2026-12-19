@@ -1,17 +1,19 @@
 import Image from "next/image";
-import { React } from "react";
+import React from "react";
 
 const HomeMain = () => {
   return (
     <>
       <Image
-        src={`/assets/Rittik_bg.jpg`}
+        src="/assets/Rittik_bg.jpg"
         fill
+        priority
+        sizes="100vw"
         className="-z-10 backdrop-blur-md h-screen"
-        alt="rs"
+        alt=""
+        aria-hidden="true"
         style={{
           objectFit: "cover",
-          brightness: 0.5
         }}
       />
 
@@ -21,9 +23,10 @@ const HomeMain = () => {
             <div className="flex justify-center items-center py-4">
               <Image
                 src="/assets/rittik.jpg"
-                height="250"
-                width="200"
-                alt="rittik soni"
+                height={250}
+                width={200}
+                priority
+                alt="Rittik Soni"
                 className="rounded-full shadow-lg shadow-gray-500"
               />
             </div>
